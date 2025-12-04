@@ -2,7 +2,10 @@
 
 **Consensus AI** is a stakeholder-sensitive text rewriting and analysis tool designed for technical writers, policy makers, and product owners. It acts as an intelligent editorial assistant that helps align documentation with complex stakeholder expectations, strategic priorities, and specific feedback logs using Google's Gemini API.
 
-![App Screenshot Placeholder](https://via.placeholder.com/800x400?text=Consensus+AI+Interface)
+<img width="1000" height="400" alt="Consensus_AI main screen" src="https://github.com/user-attachments/assets/1d0b62b1-afd1-4fbc-ac1e-0a0144749318" />
+
+<img width="600" height="400" alt="Consensus_AI AI feedback" src="https://github.com/user-attachments/assets/00bd7b0a-bf9c-4002-93e6-658c5f831d81" />
+
 
 ## 🌟 Core Functionality
 
